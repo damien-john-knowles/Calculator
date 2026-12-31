@@ -1,0 +1,132 @@
+.page {
+  box-sizing: border-box;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 48px 20px 32px;
+}
+
+.page-header {
+  margin-bottom: 28px;
+  text-align: center;
+}
+
+.page-header h1 {
+  margin-bottom: 8px;
+  font-weight: 700;
+  letter-spacing: -0.04em;
+}
+
+.calculator {
+  width: min(100%, 340px);
+  padding: 20px;
+  border: 1px solid #e5e7eb;
+  border-radius: 20px !important;
+  background: #fff;
+}
+
+.display {
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 88px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  overflow: hidden;
+  padding: 12px 16px;
+  border-radius: 12px;
+  background: #f3f5f9;
+  color: #172033;
+  font-size: clamp(2rem, 12vw, 3rem);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.status {
+  min-height: 24px;
+  margin: 8px 2px 14px !important;
+  text-align: right;
+}
+
+.keypad {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.key.MuiButton-root {
+  min-width: 0;
+  min-height: 58px;
+  border-radius: 12px;
+  background: #e9edf4;
+  color: #202a3b;
+  font-size: 1.25rem;
+  font-weight: 600;
+  box-shadow: none;
+}
+
+.key.MuiButton-root:hover {
+  background: #dce3ee;
+  box-shadow: none;
+}
+
+.key.operator-key.MuiButton-root {
+  background: #e7edff;
+  color: #2855b5;
+}
+
+.key.operator-key.MuiButton-root:hover,
+.key.operator-key.selected.MuiButton-root {
+  background: #cbd9ff;
+}
+
+.key.zero-key.MuiButton-root {
+  grid-column: span 2;
+}
+
+.key.clear-key.MuiButton-root {
+  grid-column: span 2;
+  border-color: #d3d9e3;
+  background: transparent;
+  color: #354258;
+  font-size: 1rem;
+}
+
+.key.equals-key.MuiButton-root {
+  grid-column: span 2;
+  background: #315fc3;
+  color: #fff;
+}
+
+.key.equals-key.MuiButton-root:hover {
+  background: #254eaa;
+}
+
+.key.Mui-focusVisible {
+  outline: 3px solid #142f69;
+  outline-offset: 2px;
+}
+
+.hint {
+  margin-top: 18px !important;
+  text-align: center;
+}
+
+@media (max-width: 420px) {
+  .page {
+    padding: 32px 16px 24px;
+  }
+
+  .calculator {
+    padding: 16px;
+  }
+
+  .keypad {
+    gap: 8px;
+  }
+
+  .key.MuiButton-root {
+    min-height: 54px;
+  }
+}
